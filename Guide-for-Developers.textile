@@ -34,7 +34,18 @@ Code for importing and exporting timelines resides in this package. There is a n
 
 <h3>Visualizations</h3>
 <b>timeflow.vis</b><br>
-We don't have anything like a general visualization framework, but this package contains some very simple classes for handling mouseovers, etc. It also contains some timeline-specific code, including <b>VisualAct</b> and its subclasses, which represent objects to be rendered onscreen.
+We don't have anything like a general visualization framework--the timeline and calendar view are created very much "by hand"--but this package contains some very simple classes for handling mouseovers, etc. It also contains some timeline-specific code, including <b>VisualAct</b> and its subclasses, which represent objects to be rendered onscreen. The main complexity here lies in the fact that in the Calendar we sometimes want to dynamically aggregate items that are close together onscreen. The code to handle this turns out to be subtle.
+<p>
+<b>timeflow.vis.calendar</b><br>
+Classes for rendering the calendar visualization; the meat of the code is in the <b>Grid</b> class, and much of the work is delegated to objects in the timeflow.vis package.
+<p>
+<b>timeflow.vis.timeline</b><br>
+The timeline code itself has to handle a few special tasks:
+<ul>
+<li>Finding and drawing pleasing axis increments, handled by <b>AxisTicMarks</b> and <b>AxisRenderer</b></li>
+<li>Navigating the timeline, handled by the <b>TimeSlider</b> UI component</li>
+<li>Dividing items into "tracks" and laying them out appropriately. <b>TimelineTrack</b> does the layout. It offers several different layout methods, including the "loose" layout which, bizarrely, requires the use of the Golden Ratio and the Euclidean algorithm.
+
 
 <h3>The Application</h3>
 

@@ -72,12 +72,16 @@ The bar chart a flexible and powerful way of looking at all sorts of distributio
 <br>
 <br>
 <h3>TABLE</h3>
-The table mode displays a straight forward, spreadsheet-like view of the data. It also keeps the color coding used in the timeline view (in the example below, color by location had been chosen in the timeline view and it carried over to the table). Just like a spreasheet, the table allows users to sort the data by different columns--clicking on a given header sorts the entire table. Table results are also affected by filtering actions, not showing data that has been filtered out.
+The table mode displays a straight forward, spreadsheet-like view of the data. It also keeps the color coding used in the timeline view (in the example below, color by location had been chosen in the timeline view and it carried over to the table).
+
+<b>Ordering and Sorting Values</b>
+ Just like a spreasheet, the table allows users to sort the data by different columns--clicking on a given header sorts the entire table in ascending order, double clicking orders values in descending order. Table results are also affected by filtering actions, not showing data that has been filtered out.
+Table columns can be reordered by clicking and dragging the header cell sideways.
 
 <img src="http://flowingmedia.com/timeflow/images/table.gif"> 
 <i><font color="gray">Table view.</font></i>
 
 <b>Editing Values</b>
-Users are able to edit values directly on the table. Double clicking a cell causes the editor for that cell to appear:
+Users are able to edit values directly on the table. Clicking a cell causes the editor for that cell to appear:
 <img src="http://flowingmedia.com/timeflow/images/table_editing.gif">
 <i><font color="gray">Editing a cell on the table view.</font></i>

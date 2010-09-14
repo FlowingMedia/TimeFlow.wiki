@@ -44,9 +44,9 @@ The calendar view is one of two temporal modes for visualizing data on TimeFlow 
 
 <img src="http://flowingmedia.com/timeflow/images/calendar_mode.gif"> 
 
-<b>Icons:</b>
-There is a variety of icons that appear on the calendar view: solid, outline, and concentric circles. This variety indicates different levels of aggregation:
-<li><b>Solid circle</b>: represents a single, positive data point.</li><li><b>Outlined circle</b>: represents a single data point with negative value.</li><li><b>Concentric circles</b>: represents the aggregation of multiple data points of the same type. For example, on the First 100 Days data set, there might have been five meetings at the white house and those get shown as a single set of aggregated circles. The size of the concentric circles varies depending on the number of items being aggregated.</li><li><b>Pie chart</b>:
+<b>Icons</b> (and aggregation):
+There is a variety of icons that appear on the calendar view: solid, outline, and concentric circles. This diversity indicates different levels of data aggregation. The calendar aggregates data because, unlike the timeline view where users can zoom in indefinitely, this view has limited space per unit of time (day/month/year). So our interface solution was to create visuals that would reflect increasing levels of data compactness: 
+<li><b>Solid circle</b>: represents a single, positive data point.</li><li><b>Outlined circle</b>: represents a single data point with negative value.</li><li><b>Concentric circles</b>: represents the aggregation of multiple data points of the same type. For example, on the First 100 Days data set, there might have been five meetings at the White House and those get shown as a single set of concentric circles of the same color. The size of the concentric circles varies depending on the number of items being aggregated.</li><li><b>Pie chart</b>: 
 
 Area
 

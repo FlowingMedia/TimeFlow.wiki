@@ -133,7 +133,7 @@ All views allow for filtering of values. Filters are global so, once a filter is
 As a user adds filters to the data, these options are listed in the Filters dashboard of the application. The dashboard gives a detailed view of the options at the user's disposal and allow for tweaking of values. This is also the place where users can remove specific filters. Removing all filters (including any searches) can be done by clicking on the "clear all" button at the top of the filter dashboard.
 
 <img src="http://flowingmedia.com/timeflow/images/filter_details.gif">
-<i><font color="gray">Filter dashboard showing details of filters the user has added but hasn't applied yet. Removing individual filters can be done by clicking on the red circles on the right. To remove all filters, use the "clear all" button at the top of the dashboard.</font></i>
+<i><font color="gray">Filter dashboard showing details of filters the user has added. Removing individual filters can be done by clicking on the red circles on the right of each filter. To remove all filters, use the "clear all" button at the top of the dashboard.</font></i>
 
 
 

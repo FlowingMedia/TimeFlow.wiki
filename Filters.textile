@@ -9,7 +9,7 @@ All views allow for filtering of values. Filters are global so, once a filter is
             - regular expression search typed in the same search field         
 
 <b>Field Filters</b>
-<li><b>Textual filters</b>: based on data fields, allows users to filter all data points by a given category. User chooses from a menu of filter options</li><li><b>Numeric</b>: if a data field is numeric, the filter option is presented in numeric mode, showing a bar chart of the distribution of values. Dragging the ends of the bar chart causes the filter to narrow down the values being shown on the screen. The values that fall outside of the chosen range are not shown.</li><li><b>Date filters</b>: when a data field is comprised of dates, a data filter is presented, which allows users to filter values between a starting and an ending date.</li>
+<li><b>Textual filters</b>: based on data fields, allows users to filter all data points by a given category. User chooses from a menu of filter options</li><li><b>Numeric</b>: if a data field is numeric, the filter option is presented in numeric mode, showing a bar chart of the distribution of values. Dragging the ends of the bar chart causes the filter to narrow down the values being shown on the screen, or you can also type low and high values directly into the little text boxes. The values that fall outside of the chosen range are not shown.</li><li><b>Date filters</b>: when a data field is comprised of dates, a data filter is presented, which allows users to filter values between a starting and an ending date.</li>
 
 <img src="http://flowingmedia.com/timeflow/images/filter_types.gif">
 

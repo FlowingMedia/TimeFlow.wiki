@@ -45,7 +45,7 @@ The timeline code itself has to handle a few special tasks:
 <li>Finding and drawing pleasing axis increments, handled by <b>AxisTicMarks</b> and <b>AxisRenderer</b></li>
 <li>Navigating the timeline, handled by the <b>TimeSlider</b> UI component</li>
 <li>Dividing items into "tracks" and laying them out appropriately. <b>TimelineTrack</b> does the layout. It offers several different layout methods, including the "loose" layout which, bizarrely, requires the use of the Golden Ratio and the Euclidean algorithm.
-
+</ul>
 
 <h3>The Application</h3>
 

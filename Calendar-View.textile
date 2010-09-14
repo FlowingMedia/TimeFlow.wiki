@@ -1,5 +1,5 @@
 <h3>CALENDAR</h3>
-The calendar view is one of two temporal modes for visualizing data on TimeFlow (timeline being the other). The calendar provides three different modes for viewing data:
+The calendar view is one of two temporal modes for visualizing data on TimeFlow ([[timeline|Timeline View]] being the other). The calendar provides three different modes for viewing data:
 <li><b>Daily</b>: each row represents a week, starting on Sunday and ending on Saturday.</li><li><b>Monthly</b>: each row represents a year, starting in January and ending in December</li><li><b>Yearly</b>: each row represents a decade</li>
 
 <img src="http://flowingmedia.com/timeflow/images/calendar_mode.gif"> 

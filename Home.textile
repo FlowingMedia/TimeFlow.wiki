@@ -118,6 +118,9 @@ More than anything else, the summary is useful for getting a sense of the data o
 <h3>FILTERS</h3>
 All views allow for filtering of values. Filters are global so, once a filter is set in one view, all other views will reflect the results of that action. TimeFlow provides three types of filters: search, field filters, and date filters.
 
+<img src="http://flowingmedia.com/timeflow/images/filters_menu.gif">
+<i><font color="gray">Filters menu.</font></i>
+
 <b>Search</b>
             - freeform keyword search, user types in a word into  the search textfield
             - regular expression search typed in the same search field         

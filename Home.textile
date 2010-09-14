@@ -66,7 +66,9 @@ The bar chart a flexible and powerful way of looking at all sorts of distributio
 The table mode displays a straight forward, spreadsheet-like view of the data. It also keeps the color coding used in the timeline view (in the example below, color by location had been chosen in the timeline view and it carried over to the table). Table results are also affected by filtering actions, not showing data that has been filtered out.
 
 <img src="http://flowingmedia.com/timeflow/images/table.gif"> 
+<i><font color="gray">Table view.</font></i>
 
+<b>Editing Values</b>
 Users are able to edit values directly on the table. Double clicking a cell causes the editor for that cell to appear:
 <img src="http://flowingmedia.com/timeflow/images/table_editing.gif">
 <i><font color="gray">Editing a cell on the table view.</font></i>

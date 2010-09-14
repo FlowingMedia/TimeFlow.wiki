@@ -12,5 +12,5 @@ Time Flow is a visualization tool for temporal data. It provides five display mo
 
 
 Here are other helpful documentation pages:
-<ul><li><b>[[Data]]</b>: formats, fields, etc.</li><li><b>[[Filters]]</b>: how they work</li><li><b>[[Guide for Developers]]</b>: all you ever wanted to know about the guts of the system</li>
+<ul><li><b>[[Data]]</b>: formats, fields, etc.</li><li><b>[[Filters]]</b>: how they work</li><li><b>[[How to Install]]</b>: simple instructions and troubleshooting for Mac users</li><li><b>[[Guide for Developers]]</b>: all you ever wanted to know about the guts of the system</li>
 </ul>

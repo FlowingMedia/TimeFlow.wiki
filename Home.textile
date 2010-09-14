@@ -88,3 +88,7 @@ Table columns can be reordered by clicking and dragging the header cell sideways
 Users are able to edit values directly on the table. Clicking a cell causes the editor for that cell to appear:
 <img src="http://flowingmedia.com/timeflow/images/table_editing.gif">
 <i><font color="gray">Editing a cell on the table view.</font></i>
+<br>
+<br>
+<h3>LIST</h3>
+Lists all data points currently visible on the timeline. This means that search and filters affect the results being shown on the list. 

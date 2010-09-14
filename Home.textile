@@ -30,3 +30,6 @@ One way to unpack extra dimensions in TimeFlow is to set "tracks" in the timelin
 <b>Layout</b>
 By definition, a visual timeline plots data points along a time axis. However, there is more than one way to plot the points. TimeFlow offers three different layout options. These options are visible both in the visualization itself as well as one the navigation bar at the bottom of the screen.
 <li><b>Diagonal</b>: arranges data point from top to bottom in the order it happens, creating diagonal patterns. This mode makes it easy to understand exactly the order of events.<li><b>Loose</b>: the vertical location of data points is flexible. This mode makes it easy to see bursts of activity over time<li><b>Graph</b>: aggregates data points over time. For example, if there have been 30 events on one day and 15 the next, the first day will exhibit a bar that is twice as high as the one on the second day.</li>
+
+<img src="http://flowingmedia.com/timeflow/images/timeline_diagonal_layout.gif" width=200>  <img src="http://flowingmedia.com/timeflow/images/timeline_loose_layout.gif" width=200>  <img src="http://flowingmedia.com/timeflow/images/timeline_graph_layout"  width=190>
+<i><font color="gray">Left: diagonal layout. Center: loose layout. Right: graph layout.</font></i>

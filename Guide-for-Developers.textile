@@ -19,6 +19,9 @@ In addition, each <b>ActDB</b> has a source field and a description field, to no
 <b>timeflow.data.db.filter</b><br>
 Selecting subsets of <b>Act</b>s is handled by <b>ActFilter</b> subclasses that either "accept" or "reject" individual <b>Act</b>s. This package contains an unsurprising set of filters, for selecting items by particular field values, by regex matching, etc.
 <p>
+<b>timeflow.data.analysis</b><br>
+TimeFlow offers a small set of "analysis" operators in its Summary view--quick statistics involving number and frequencies of values, ranges, etc. These statistics are defined in this package. These have a very straightforward API, so extending to include new statistics would be a good first entry-point into the code.
+<p>
 <b>timeflow.data.format.field</b><br>
 This package handles reading and writing the values of individual fields. The main subtlety is that we need to do a lot of guessing. We want to be able to import data from sources where types may not be specified, so we need to guess the type of a value given only its String representation. Sometimes this is straightforward: for example, a string beginning "http://" is probably a URL. But in other cases it's tricky. Is "90210" really a number?
 <p>
@@ -27,8 +30,9 @@ To encapsulate the code for this messiness, there is an abstract <b>FieldFormat<
 <b>timeflow.data.format.file</b><br>
 Code for importing and exporting timelines resides in this package. There is a native "TimeFlow" format, which consists of some metadata (field names and types, etc.) followed by tab-delimited text. There are also routines for reading tab/comma-separated values (TSV, CSV) and the MIT SIMILE timeline format. Some of the parsing code is a bit complex because it turns out that our key use case for TSV is cutting and pasting from Excel, and Excel's output TSV can actually be ambiguous in situations involving quoted text with line breaks.
 
-
 <h3>Visualizations</h3>
+<b>timeflow.vis</b><br>
+We don't have anything like a general visualization framework, but this package contains some very simple classes for handling mouseovers, etc. It also contains some timeline-specific code, including <b>VisualAct</b> and its subclasses, which represent objects to be rendered onscreen.
 
 <h3>The Application</h3>
 

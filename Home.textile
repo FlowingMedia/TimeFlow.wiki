@@ -12,7 +12,7 @@ We currently support three data formats:
 
 <h3>TIMELINE</h3>
 The timeline view is one of two temporal modes for visualizing data on TimeFlow (calendar is the other temporal view). The timeline shows two kinds of time-based events:
-<ul><li>point-in-time events: those that happen at a given moment in time, represented by a dot and a label</li><li>date-range events: those event that have duration in time, represented by a horizontal line and label</li><ul>
+<ul><li>point-in-time events: those that happen at a given moment in time, represented by a dot and a label</li><li>date-range events: those events that have duration in time, represented by a horizontal line and label</li><ul>
 
 <b>Timeline Navigation</b>
 Most investigative data sets are too big to fit in a single screen, so scrolling is crucial. In TimeFlow, the timeline scrolling mechanism also functions as a zoom control. 

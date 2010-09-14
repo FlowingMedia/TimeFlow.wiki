@@ -8,7 +8,7 @@ Time Flow is a visualization tool for temporal data. It provides five display mo
 We currently support three data formats:
 <ul><li>paste from spreadsheet/HTML page</li><li>import CSV file</li><li>import TSV file</li></ul>
 
-<b>Limitation</b>: if your database has more than 20,000 rows, you may run into problems. Also, once your database has more than a few thousand rows, you may experience sluggish response time.
+<b>Limitation</b>: if your database has more than 20,000 rows, you may run into problems. Also, once your database has more than a few thousand rows, you may experience a distinct pause during loading.
 
 <h3>TIMELINE</h3>
 The timeline view is one of two temporal modes for visualizing data on TimeFlow (calendar is the other temporal view). The timeline shows two kinds of time-based events:

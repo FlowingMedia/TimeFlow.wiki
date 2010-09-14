@@ -16,3 +16,8 @@ The tool helps you analyze temporal data with five different displays:
 Here are other helpful documentation pages:
 <ul><li><b>[[How to download and install|Download and Install TimeFlow]]</b>: simple instructions and troubleshooting for Mac users</li><li><b>[[Data]]</b>: formats, fields, etc.</li><li><b>[[Filters]]</b>: how they work</li><li><b>[[Guide for Developers]]</b>: all you ever wanted to know about the guts of the system</li>
 </ul>
+
+
+<b>To report bugs</b>, feel free to email us or to post directly to the Github issue tracker.
+<p>
+<b>To propose or discuss new features</b>, edit the [[New Feature Discussion]] page.

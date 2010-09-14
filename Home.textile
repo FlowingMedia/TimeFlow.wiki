@@ -50,4 +50,4 @@ There is a variety of icons that appear on the calendar view: solid, outline, an
 
 
 <b>Calendar Layout</b>
-<li><b>Loose</b>: shows days/months/years at a set size, where the user counts on a vertical scroll bar to navigate the data </li><li><b>Compressed</b>: compressed the size of days/month/years in an attempt to pack as much of the calendar in a single screen as possible </li>
+<li><b>Loose</b>: shows days/months/years at a pre-set size, where the user counts on a vertical scroll bar to navigate the data </li><li><b>Compressed</b>: compressed the size of days/month/years in an attempt to pack as much of the calendar in a single screen as possible </li>

@@ -20,6 +20,6 @@ Most investigative data sets are too big to fit in a single screen, so scrolling
 <img src="http://flowingmedia.com/timeflow/images/timeline_no_tracks_explanation.gif">
 <b>Zooming</b>
 These are the multiple ways users can zoom in the Timeline mode of TimeFlow:
-<li><b>Double click</b>: double clicking anywhere on the timeline canvas causes the visualization to zoom in</lib><li><b>Click and drag</b>: clicking and dragging anywhere on the timeline canvas causes the timeline to focus solely on that time slice</lib><li><b>Navigation Bar</b>: by clicking and dragging the yellow handles on the navigation bar, users adjust the viewing window, zooming in and out of the data set.</li><li><b>Time Buttons</b>: the time markers (years, months, days) at the bottom of the screen are interactive. Clicking on one of them causes the timeline to focus solely on that time slice.</li>
+<li><b>Double click</b>: double clicking anywhere on the timeline canvas causes the visualization to zoom in</lib><li><b>Click and drag</b>: clicking and dragging anywhere on the timeline canvas causes the timeline to focus solely on that time slice</lib><li><b>Navigation Bar</b>: dragging the yellow handles on the navigation bar adjusts the viewing window, zooming in and out of the data set.</li><li><b>Time Buttons</b>: the time markers (years, months, days) at the bottom of the screen are interactive. Clicking on one of them causes the timeline to focus solely on that time slice.</li>
 zoom out
 zoom out 100%

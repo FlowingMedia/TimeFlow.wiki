@@ -1,0 +1,6 @@
+<h3>SUMMARY</h3>
+The summary lists key points and simple statistics about the data set such as the earliest and latest dates, the number of events, average of numerical values, etc. In addition, the summary also alerts about missing and blank values for each of the fields in the data set.
+
+More than anything else, the summary is useful for getting a sense of the data overall and for finding out potential problems.
+<br>
+<br>

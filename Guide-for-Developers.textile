@@ -1,4 +1,4 @@
-TimeFlow is a work in progress, and we'd love to have you help it grow. This page gives an overview of the code, along with some possible places to dive in. Whether you're just curious about the TimeFlow inner workings, want to customize for a new use, or are a student looking for a long-term project, read on!
+The <b>TimeFlow Analytical Timeline</b> is a work in progress, and we'd love to have you help it grow. This page gives an overview of the code, along with some possible places to dive in. Whether you're just curious about the TimeFlow inner workings, want to customize for a new use, or are a student looking for a long-term project, read on!
 
 If you just want a few tips before reading the code, the top things to know are:
 <ul>
@@ -7,6 +7,14 @@ If you just want a few tips before reading the code, the top things to know are:
 <li><b>timeflow.views</b> is the package with the entry points for the main data views</li>
 <li><b>timeflow.app.*</b> contains the entry point for the application: TimeflowAppLauncher.
 </ul>
+
+<h1>Compiling and building</h1>
+The application was developed as an Eclipse project, and we've included the appropriate Eclipse .project and .settings material so that Eclipse uses can import it directly. But we because this is all Java and currently uses no third-party libraries, you could also compile easily with other tools or even from the command line. If you do use Eclipse, and want to contribute back to the main codebase, please put your project settings not to autoformat: this keeps text changes to a minimum.
+
+If you're interested in editing images, the images_original directory contains layered Photoshop files with text preserved.
+
+
+
 
 <h1>Code Structure</h1>
 

@@ -24,3 +24,5 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 <h1>Thanks</h1>
 
 Many thanks to Jonathan Feinberg, for patient technical and design advice.
+
+Thanks to Daniel Newman for advice and help with data and design.

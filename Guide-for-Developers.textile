@@ -2,9 +2,9 @@ TimeFlow is a work in progress, and we'd love to have you help it grow. This pag
 
 If you just want a few tips before reading the code, the top things to know are:
 <ul>
-<li><b>timeflow.data.db.ActDB</b> is a simple in-memory database that all components use.</li>
-<li><b>timeflow.model.TFModel</b> is the "model" holding the current data, selections, and visual mappings that are used across components.</li>
-<li><b>timeflow.views.*</b> is the package with the entry points for the main data views</li>
+<li>The main data structure for a timeline database is the <b>timeflow.data.db.ActDB</b>, a simple in-memory database.</li>
+<li>The many UI components communicate via the <b>timeflow.model.TFModel</b> , which holds the current data, selections, and visual mappings and fires events when they change.</li>
+<li><b>timeflow.views</b> is the package with the entry points for the main data views</li>
 <li><b>timeflow.app.*</b> contains the entry point for the application: TimeflowAppLauncher.
 </ul>
 

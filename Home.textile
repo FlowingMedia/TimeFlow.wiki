@@ -63,7 +63,7 @@ The bar chart a flexible and powerful way of looking at all sorts of distributio
 <br>
 <br>
 <h3>TABLE</h3>
-The table mode displays a straight forward, spreadsheet-like view of the data. It also keeps the color coding used in the timeline view (in the example below, color by location had been chosen in the timeline view and it carried over to the table). Table results are also affected by filtering actions, not showing data that has been filtered out.
+The table mode displays a straight forward, spreadsheet-like view of the data. It also keeps the color coding used in the timeline view (in the example below, color by location had been chosen in the timeline view and it carried over to the table). Just like a spreasheet, the table allows users to sort the data by different columns--clicking on a given header sorts the entire table. Table results are also affected by filtering actions, not showing data that has been filtered out.
 
 <img src="http://flowingmedia.com/timeflow/images/table.gif"> 
 <i><font color="gray">Table view.</font></i>

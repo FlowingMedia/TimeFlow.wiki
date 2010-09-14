@@ -25,29 +25,30 @@ Some additional time-related classes can be found in the <b>timeflow.vis.timelin
 The data that backs "acts" on a timeline is represented using a simple in-memory database, an <b>ActDB</b> that contains individual records called <b>Act</b>s. An ActDB has a schema that includes <b>Field</b>s that can be of arbitrary types. 
 
 In addition, each <b>ActDB</b> has a source field and a description field, to note its provenance. It also allows "aliasing," where a <b>Field</b> with one name can be referred to by a different one. This may seem odd, but it turns out to be extremely convenient in setting up the visualization: we can simply alias special Strings to mean the fields that define color, size, and other visual attributes.
-<p>
+
 <b>timeflow.data.db.filter</b><br>
 Selecting subsets of <b>Act</b>s is handled by <b>ActFilter</b> subclasses that either "accept" or "reject" individual <b>Act</b>s. This package contains an unsurprising set of filters, for selecting items by particular field values, by regex matching, etc.
-<p>
+
 <b>timeflow.data.analysis</b><br>
 TimeFlow offers a small set of "analysis" operators in its Summary view--quick statistics involving number and frequencies of values, ranges, etc. These statistics are defined in this package. These have a very straightforward API, so extending to include new statistics would be a good first entry-point into the code.
-<p>
+
 <b>timeflow.data.format.field</b><br>
 This package handles reading and writing the values of individual fields. The main subtlety is that we need to do a lot of guessing. We want to be able to import data from sources where types may not be specified, so we need to guess the type of a value given only its String representation. Sometimes this is straightforward: for example, a string beginning "http://" is probably a URL. But in other cases it's tricky. Is "90210" really a number?
-<p>
+
 To encapsulate the code for this messiness, there is an abstract <b>FieldFormat</b> class that contains stubs for parsing, guessing, and formatting data. Then we have subclasses corresponding the Strings, String arrays, Date/Times, numbers, and URLs.
-<p>
+
 <b>timeflow.data.format.file</b><br>
 Code for importing and exporting timelines resides in this package. There is a native "TimeFlow" format, which consists of some metadata (field names and types, etc.) followed by tab-delimited text. There are also routines for reading tab/comma-separated values (TSV, CSV) and the MIT SIMILE timeline format. Some of the parsing code is a bit complex because it turns out that our key use case for TSV is cutting and pasting from Excel, and Excel's output TSV can actually be ambiguous in situations involving quoted text with line breaks.
 
 <h3>Visualizations</h3>
 <b>timeflow.vis</b><br>
 We don't have anything like a general visualization framework--the timeline and calendar view are created very much "by hand"--but this package contains some very simple classes for handling mouseovers, etc. It also contains some timeline-specific code, including <b>VisualAct</b> and its subclasses, which represent objects to be rendered onscreen. The main complexity here lies in the fact that in the Calendar we sometimes want to dynamically aggregate items that are close together onscreen. The code to handle this turns out to be subtle.
-<p>
-<b>timeflow.views</b> contains the UI for the various views. The BarChartView is an excellent starting place to see how these work.<br>
+
+<b>timeflow.views</b> contains the UI for the various views. The BarChartView is an excellent starting place to see how these work.
+
 <b>timeflow.vis.calendar</b><br>
 Classes for rendering the calendar visualization; the meat of the code is in the <b>Grid</b> class, and much of the work is delegated to objects in the timeflow.vis package.
-<p>
+
 <b>timeflow.vis.timeline</b><br>
 The timeline code itself has to handle a few special tasks:
 <ul>
@@ -58,11 +59,11 @@ The timeline code itself has to handle a few special tasks:
 
 <h3>The Application</h3>
 <b>timeflow.app</b> holds the main application code itself. The app is launched in the TimeflowAppLauncher, but the JFrame that holds the whole thing is TimeflowApp. (This indirection seemed to be necessary to get correct menu bar behavior on Macs.)
-<p>
+
 <b>timeflow.app.ui</b> has a collection of various Swing UI components for controls, editing, etc.
-<p>
+
 <b>timeflow.app.ui.filter</b> has UI components specifically related to filtering by date, number, and category.
-<p>
+
 <b>timeflow.app.actions</b> has Swing Actions that relate to various menu items in the main application. Not every action is implemented as a Java Action, however; we found that keeping the file-related actions in the main application actually simplified the code a lot.
 
 <h1>Entry points for contributors</h1>
@@ -72,7 +73,7 @@ We'd be delighted if you'd like to help us with this project! As you play with t
 <h3>Input/Output</h3>
 
 It would be wonderful to have better ways of acquiring data and exporting it. Wikipedia has many timelines of data... the format's not completely standard, but writing a flexible parser would instantly give access to a huge amount of information.
-<p>
+
 It would be terrific to allow users to export timelines as images, PDF/EPS, or as Simile interactive timelines. Implementing these features may not be too difficult. Possible approaches are:
 <ul>
 <li><b>Images</b> The current rendering implementation of the timeline and calendar were specifically designed to decouple drawing from UI components. It might be relatively simple to render to an offscreen image and save it.</li>

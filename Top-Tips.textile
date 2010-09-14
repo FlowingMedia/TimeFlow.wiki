@@ -1,0 +1,4 @@
+<img src="http://flowingmedia.com/timeflow/images/timeflow_explanation.gif">
+<br>
+<br>
+<ul><li>Use the examples menu to get started</li><li>Use tabs at top to change views <font color="gray">(visualization modes)</font></li><li>Use the scrollbar at bottom to navigate the timeline</li></ul>

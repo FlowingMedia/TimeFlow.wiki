@@ -1,11 +1,26 @@
 <h3>DATA IMPORT</h3>
 We currently support three data formats. All rely on a grid structure for your data, so you typically would have a column for start date, a column for end dates if present, and columns for other related data. All our current importers expected a "header row" at the beginning; in other words, the first row of the grid is interpreted as names of columns.
+<br>
+Note that importing data can be a delicate process. TimeFlow provides feedback at every step, but it's a good practice to scan any imported data for errors or oddities. We have also found that viewing data in TimeFlow often exposes errors that had been in the data for a long time but had not been seen!
+<br>
+Current import options are:
 <ul>
 <li>paste from spreadsheet/HTML page. You can cut and paste from either an Excel grid or an HTML table. <font color="gray">Note that if your Excel file includes long text fields with line breaks and quotes, you should check the results of your import carefully: Excel's format can actually be ambiguous in certain situations.</font></li>
 <li>import CSV file</li>
 <li>import TSV file</li>
 </ul>
+<b>Did mistakes happen?</b> If the program has trouble understanding ("parsing") the data, it will create a special error column holding values that gave it trouble. You can then sort and search this column like any other to scan for problems.<br>
+
 <b>Limitation</b>: if your database has more than 20,000 rows, you may run into problems. Also, once your database has more than a few thousand rows, you may experience noticeable delays when loading.
+<br>
+<h3>EDITING</h3>
+You can edit your data in many ways! Rows can be editing in several of the views:
+<ul>
+<li><b>Timeline and Calendar</b> Right-click (ctrl-click on Mac) on any item to bring up a menu that lets you edit or delete it. You also can right-click at an empty point to create a new item at that time.</li>
+<li><b>List</b> The blue "EDIT" links next to items bring up an editing window.</li>
+<li><b>Table</b> Double-click on any cell to edit directly in the table itself.</li>
+</li>
+
 <br>
 <h3>STARTING FROM SCRATCH</h3>
 You can create a new database in several ways. The "New..." option in the File menu creates a completely blank database; you'll then have to use the "Add Field.." menu option to add fields. You also can create a database with the same set of fields as an existing one, or use "New From Template" to create one with basic fields.

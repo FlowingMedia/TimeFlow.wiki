@@ -24,7 +24,7 @@ These are the multiple ways users can perform zooming actions in the Timeline mo
 
 <b>Tracks</b>
 One way to unpack extra dimensions in TimeFlow is to set "tracks" in the timeline. Tracks arrange the data according to a given category. In the First 100 Days example, we could set tracks to "location" and see all the events grouped by where they happened:
- 
+
 <img src="http://flowingmedia.com/timeflow/images/timeline_tracks.gif">
 
 <b>Layout</b>
@@ -55,8 +55,14 @@ There is a variety of icons that appear on the calendar view: solid, outline, an
 <br>
 <h3>BAR CHART</h3>
 The bar chart in TimeFlow shows aggregate views of data. For example, if I'm viewing the events in the First 100 Days by type (as tracks in the timeline), this view will show me a bar chat of how many remarks, meetings, calls, trips there are in the entire data set:
- 
+
 <img src="http://flowingmedia.com/timeflow/images/bar_chart.gif"> 
 
 <b>Bar Chart Controls</b>
 The bar chart a flexible and powerful way of looking at all sorts of distributions in a data set. Users can choose the category by which to bin the data and the units by which to compute the bar (by amount, number of events, etc). Any of the categories that can be used as "tracks" in the timeline, can be used as bins in the bar chart. 
+<br>
+<br>
+<h3>TABLE</h3>
+The table mode displays a straight forward, spreadsheet-like view of the data with a couple of twists. 
+
+<img src="http://flowingmedia.com/timeflow/images/table.gif"> 

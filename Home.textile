@@ -91,4 +91,13 @@ Users are able to edit values directly on the table. Clicking a cell causes the 
 <br>
 <br>
 <h3>LIST</h3>
-Lists all data points currently visible on the timeline. This means that search and filters affect the results being shown on the list. 
+Lists all data points currently visible on the timeline. This means that the use of search and filters affect the results being shown on the list.
+
+<img src="http://flowingmedia.com/timeflow/images/list_mode.gif">
+<i><font color="gray">List view.</font></i>
+
+<b>Editing</b>
+Editing of each data point is available by clicking on the "edit" link under that record's title. The editing dialog box allows users to edit every field associated with that entry: 
+
+<img src="http://flowingmedia.com/timeflow/images/edit_record_window.gif">
+<i><font color="gray">Editing an entry on list view.</font></i>

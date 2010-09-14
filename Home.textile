@@ -51,7 +51,7 @@ There is a variety of icons that appear on the calendar view: solid, outline, an
 <br>
 <img src="http://flowingmedia.com/timeflow/images/calendar_icons.gif">
 <i><font color="gray">The calendar has different icons for different levels of data aggregation:
-- solid circles = single positive data value
+- solid circle = single positive data value
 - outlined circle = single negative data value
 - concentric circles = multiple data points of the same type
 - pie cart = compilation of multiple sets of concentric circles </font></i>

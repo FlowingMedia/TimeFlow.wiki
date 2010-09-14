@@ -1,5 +1,9 @@
-TimeFlow is a Java desktop program. You can download a zip archive containing the application <a href="http://github.com/FlowingMedia/TimeFlow/downloads">on the TimeFlow download page</a>. 
-
+<h3>DOWNLOAD</h3>
+TimeFlow is a Java desktop program. 
+Download a zip archive containing the application <a href="http://github.com/FlowingMedia/TimeFlow/downloads">on the TimeFlow download page</a>. 
+<br>
+<br>
+<h3>INSTALL</h3>
 To "install" the program, all you need to do is unzip the zip archive. On Macs and Windows machines, you can do this by double-clicking the file. It will automatically unzip on a Mac; on a PC you may need to click an "extract all" button and choose a directory for the files to go.
 
 Once you've extracted the files, you can run the program by double-clicking on the Timeline.jar file. We've tested this on Macintosh and Windows machines.

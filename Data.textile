@@ -1,7 +1,7 @@
 <h3>DATA IMPORT</h3>
-We currently support three data formats:
+We currently support three data formats. All rely on a grid structure for your data, so you typically would have a column for start date, a column for end dates if present, and columns for other related data. All our current importers expected a "header row" at the beginning; in other words, the first row of the grid is interpreted as names of columns.
 <ul>
-<li>paste from spreadsheet/HTML page. You can cut and paste from either an Excel grid or an HTML table. <font color="gray">Note that if your Excel file includes long text fields with line breaks and quotes, you should check the results of your import carefully: Excel's format can actually be ambiguous in certain situations.<font color="gray"></li>
+<li>paste from spreadsheet/HTML page. You can cut and paste from either an Excel grid or an HTML table. <font color="gray">Note that if your Excel file includes long text fields with line breaks and quotes, you should check the results of your import carefully: Excel's format can actually be ambiguous in certain situations.</font></li>
 <li>import CSV file</li>
 <li>import TSV file</li>
 </ul>

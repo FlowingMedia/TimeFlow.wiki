@@ -44,6 +44,7 @@ Code for importing and exporting timelines resides in this package. There is a n
 <b>timeflow.vis</b><br>
 We don't have anything like a general visualization framework--the timeline and calendar view are created very much "by hand"--but this package contains some very simple classes for handling mouseovers, etc. It also contains some timeline-specific code, including <b>VisualAct</b> and its subclasses, which represent objects to be rendered onscreen. The main complexity here lies in the fact that in the Calendar we sometimes want to dynamically aggregate items that are close together onscreen. The code to handle this turns out to be subtle.
 <p>
+<b>timeflow.views</b> contains the UI for the various views. The BarChartView is an excellent starting place to see how these work.<br>
 <b>timeflow.vis.calendar</b><br>
 Classes for rendering the calendar visualization; the meat of the code is in the <b>Grid</b> class, and much of the work is delegated to objects in the timeflow.vis package.
 <p>
@@ -60,14 +61,30 @@ The timeline code itself has to handle a few special tasks:
 <p>
 <b>timeflow.app.ui</b> has a collection of various Swing UI components for controls, editing, etc.
 <p>
-<b>timeflow.app.ui.filter</b> has UI components specifically related to filter by date, number, and category.
+<b>timeflow.app.ui.filter</b> has UI components specifically related to filtering by date, number, and category.
 <p>
 <b>timeflow.app.actions</b> has Swing Actions that relate to various menu items in the main application. Not every action is implemented as a Java Action, however; we found that keeping the file-related actions in the main application actually simplified the code a lot.
 
 <h1>Entry points for contributors</h1>
 
+We'd be delighted if you'd like to help us with this project! As you play with the application and look through code, you'll likely have your own ideas of things that could be improved. But here are a few ways we can think of to extend the code.
+
 <h3>Input/Output</h3>
+
+It would be wonderful to have better ways of acquiring data and exporting it. Wikipedia has many timelines of data... the format's not completely standard, but writing a flexible parser would instantly give access to a huge amount of information.
+<p>
+It would be terrific to allow users to export timelines as images, PDF/EPS, or as Simile interactive timelines. Implementing these features may not be too difficult. Possible approaches are:
+<ul>
+<li><b>Images</b> The current rendering implementation of the timeline and calendar were specifically designed to decouple drawing from UI components. It might be relatively simple to render to an offscreen image and save it.</li>
+<li><b>EPS/PDF</b>  We could not find a good PDF library compatible with the BSD license, but if you find one--or use one with a different license for your own use--this would likely be very similar to the case of saving to a JPEG or TIFF.</li>
+<li><b>SIMILE</B> The MIT Simile project gives an excellent way to show timelines on the web. Their format is quite nice, and writing to it is probably not hard. The most difficult thing might be deciding how to let people customize their export.
+</ul>
+
 
 <h3>More visualizations</h3>
 
+As we programmed this project, we realized that it was fairly easy to write non-time-based views. See the Bar Chart, for example. If you're interested in writing Java visualization code, the data and selection infrastructure of TimeFlow may be quite useful. (In fact, conceivably it could point the way to a more general open-source visualization application; currently there are many open source toolkits but fewer actual applications.)
+
 <h3>More statistics</h3>
+
+From adding outlier/error detection to statistical modeling, TimeFlow could benefit from more analytics. This would be a good place to start in the code; the <b>timeflow.data.analysis</b> package, for instance, is very self-contained.

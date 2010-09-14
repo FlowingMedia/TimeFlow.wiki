@@ -1,1 +1,9 @@
 TimeFlow is a work in progress, and we'd love to have you help it grow. This page gives an overview of the code, along with some possible places to dive in. Whether you're just curious about the TimeFlow inner workings, want to customize for a new use, or are a student looking for a long-term project, read on!
+
+<h1>Code Structure</h1>
+
+<h2>Data</h2>
+
+<h2>Visualizations</h2>
+
+<h2>The Application</h2>

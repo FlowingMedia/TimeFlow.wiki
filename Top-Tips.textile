@@ -1,3 +1,5 @@
-<ul><li>Use the examples menu to get started</li><li>Use tabs at top to change views <font color="gray">(visualization modes)</font></li><li>Use the scrollbar at bottom to navigate the timeline: drag the light yellow to move the time window, drag the orange bars to expand or contract.</li></ul>
+<ul><li>Use the examples menu to get started</li><li>The tabs at top to change views <font color="gray">(visualization modes)</font></li><li>In the timeline view, you can use the scrollbar at bottom to navigate the timeline: drag the light yellow to move the time window, drag the orange bars to expand or contract.</li>
+<li>This is an "alpha" release: it's an early version that may have bugs and glitches. We're hoping to hear your feedback. Let us know what you think!</li>
+</ul>
 <br><br>
 <img src="http://flowingmedia.com/timeflow/images/timeflow_explanation.gif">

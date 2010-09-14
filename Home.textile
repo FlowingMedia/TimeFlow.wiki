@@ -23,6 +23,6 @@ These are the multiple ways users can perform zooming actions in the Timeline mo
 <li><b>Double click</b>: double clicking anywhere on the timeline canvas causes the visualization to zoom in</lib><li><b>Click and drag</b>: clicking and dragging anywhere on the timeline canvas causes the timeline to focus solely on that time slice</lib><li><b>Navigation Bar</b>: dragging the yellow handles on the navigation bar adjusts the viewing window, zooming in and out of the data set.</li><li><b>Time Buttons</b>: the time markers (years, months, days) at the bottom of the screen are interactive. Clicking on one of them causes the timeline to focus solely on that time slice.</li><li><b>Zoom Out Button</b>: each click on this button zooms out the data in the window twice</li><li><b>Zoom Out 100% Button</b>: clicking this button causes all of the data points to be visible in the timeline, providing the most zoomed out view in the application</li>
 
 <b>Tracks</b>
-One way to "unpack" extra dimensions in TimeFlow data is to set "tracks" in the timeline. Tracks arrange the data according to a given category. In the First 100 days example, we could set tracks to "location" and see all the events grouped by where they happened:
+One way to "unpack" extra dimensions in TimeFlow is to set "tracks" in the timeline. Tracks arrange the data according to a given category. In the First 100 days example, we could set tracks to "location" and see all the events grouped by where they happened:
 
 <img src="http://flowingmedia.com/timeflow/images/timeline_tracks.gif">

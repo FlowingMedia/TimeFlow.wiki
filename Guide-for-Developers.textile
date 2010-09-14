@@ -56,6 +56,13 @@ The timeline code itself has to handle a few special tasks:
 </ul>
 
 <h3>The Application</h3>
+<b>timeflow.app</b> holds the main application code itself. The app is launched in the TimeflowAppLauncher, but the JFrame that holds the whole thing is TimeflowApp. (This indirection seemed to be necessary to get correct menu bar behavior on Macs.)
+<p>
+<b>timeflow.app.ui</b> has a collection of various Swing UI components for controls, editing, etc.
+<p>
+<b>timeflow.app.ui.filter</b> has UI components specifically related to filter by date, number, and category.
+<p>
+<b>timeflow.app.actions</b> has Swing Actions that relate to various menu items in the main application. Not every action is implemented as a Java Action, however; we found that keeping the file-related actions in the main application actually simplified the code a lot.
 
 <h1>Entry points for contributors</h1>
 

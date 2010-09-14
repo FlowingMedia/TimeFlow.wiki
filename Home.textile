@@ -1,4 +1,3 @@
-
 <h1>TimeFlow
 <font color="gray">Visual timelines for investigation</font></h1>
 Time Flow is a visualization tool for temporal data. It provides five display modes:
@@ -31,7 +30,7 @@ These are the multiple ways users can perform zooming actions in the Timeline mo
 
 <b>Tracks</b>
 One way to unpack extra dimensions in TimeFlow is to set "tracks" in the timeline. Tracks arrange the data according to a given category. In the First 100 Days example, we could set tracks to "location" and see all the events grouped by where they happened:
-
+ 
 <img src="http://flowingmedia.com/timeflow/images/timeline_tracks.gif">
 
 <b>Layout</b>
@@ -74,7 +73,7 @@ There is a variety of icons that appear on the calendar view: solid, outline, an
 <br>
 <h3>BAR CHART</h3>
 The bar chart in TimeFlow shows aggregate views of data. For example, if I'm viewing the events in the First 100 Days by type (as tracks in the timeline), this view will show me a bar chat of how many remarks, meetings, calls, trips there are in the entire data set:
-
+ 
 <img src="http://flowingmedia.com/timeflow/images/bar_chart.gif"> 
 
 <b>Bar Chart Controls</b>
@@ -108,3 +107,26 @@ Editing of each data point is available by clicking on the "edit" link under tha
 
 <img src="http://flowingmedia.com/timeflow/images/edit_record_window.gif">
 <i><font color="gray">Editing an entry on list view.</font></i>
+<br>
+<br>
+<h3>SUMMARY</h3>
+The summary lists key points and simple statistics about the data set such as the earliest and latest dates, the number of events, average of numerical values, etc. In addition, the summary also alerts about missing and blank values for each of the fields in the data set.
+
+More than anything else, the summary is useful for getting a sense of the data overall and for finding out potential problems.
+<br>
+<br>
+<h3>FILTERS</h3>
+All views allow for filtering of values. Filters are global so, once a filter is set in one view, all other views will reflect the results of that action. TimeFlow provides three types of filters: search, field filters, and date filters.
+
+<b>Search</b>
+            - freeform keyword search, user types in a word into  the search textfield
+            - regular expression search typed in the same search field         
+
+<b>Field Filters</b>
+<li><b>Textual filters</b>: based on data fields, allows users to filter all data points by a given category. User chooses from a menu of filter options</li><li><b>Numeric</b>: if a data field is numeric, the filter option is presented in numeric mode, showing a bar chart of the distribution of values. Dragging the ends of the bar chart causes the filter to narrow down the values being shown on the screen. The values that fall outside of the chosen range are not shown.</li><li><b>Date filters</b>: when a data field is comprised of dates, a data filter is presented, which allows users to filter values between a starting and an ending date.</li>
+
+<b>Note</b>: The navigation bar is not a date filter; it only affects what’s visible on the timeline view, but doesn’t filter out values from the table, list, and calendar views.
+
+  
+ 
+

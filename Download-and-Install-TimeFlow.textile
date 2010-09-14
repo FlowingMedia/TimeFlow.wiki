@@ -1,5 +1,5 @@
 <h3>DOWNLOAD</h3>
-TimeFlow is a Java desktop program. 
+<b>TimeFlow Analytical Timeline</b> is a Java desktop program. 
 Download a zip archive containing the application <a href="http://github.com/FlowingMedia/TimeFlow/downloads">on the TimeFlow download page</a>. 
 <br>
 <br>

@@ -8,8 +8,11 @@ The program itself is divided into three main parts: data handling, visualizatio
 
 <h3>Data</h3>
 
-package <b>timeflow.data.time</b><br>
+<b>timeflow.data.time</b><br>
 As you might expect, a timeline program needs to deal with dates and times at many points. We've steered clear of complex third-party libraries, and have created a few minimal classes for handling time data explicitly. Internally, we represent Date/Time objects in two ways: sometimes as long-valued timestamps, and sometimes as a <b>RoughTime</b> object that contains a timestamp plus a <b>TimeUnit</b> object that functions as an indicator of precision. This package also contains an <b>Interval</b> object representing a span between two long-valued timestamps.
+
+<b>timeflow.data.db</b><br>
+The data that backs "acts" on a timeline is represented using a simple in-memory database, an <b>ActDB</b> that contains individual records called <b>Act</b>s. An ActDB has a schema that includes <b>Field</b>s that can be of arbitrary types. 
 
 <h3>Visualizations</h3>
 

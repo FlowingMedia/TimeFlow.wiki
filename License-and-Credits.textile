@@ -1,8 +1,8 @@
-
 <h1>Credits</h1>
 
 TimeFlow was created by Fernanda Vi&eacute;gas and Martin Wattenberg (Flowing Media, Inc.) and Sarah Cohen (Duke University). The initial development was sponsored by Duke University’s DeWitt Wallace Center for Media and Democracy
 
+The example timelines distributed with the software are reproduced with permission; use the "Notes" tab to view full credit and source information.
 
 <h1>License</h1>
 

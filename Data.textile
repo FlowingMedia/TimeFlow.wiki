@@ -19,7 +19,9 @@ You can edit your data in many ways! Rows can be editing in several of the views
 <li><b>Timeline and Calendar</b> Right-click (ctrl-click on Mac) on any item to bring up a menu that lets you edit or delete it. You also can right-click at an empty point to create a new item at that time.</li>
 <li><b>List</b> The blue "EDIT" links next to items bring up an editing window.</li>
 <li><b>Table</b> Double-click on any cell to edit directly in the table itself.</li>
-</li>
+<li><b>Notes</b> This view lets you edit the description field associated to each database.</li>
+</ul>
+The Edit menu also provides options for editing the source field, rearrange field order, and deleting and adding fields.
 
 <br>
 <h3>STARTING FROM SCRATCH</h3>

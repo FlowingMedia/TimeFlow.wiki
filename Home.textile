@@ -33,3 +33,11 @@ By definition, a visual timeline plots data points along a time axis. However, t
 
 <img src="http://flowingmedia.com/timeflow/images/timeline_diagonal_layout.gif" width=200>  <img src="http://flowingmedia.com/timeflow/images/timeline_loose_layout.gif" width=200>  <img src="http://flowingmedia.com/timeflow/images/timeline_graph_layout"  width=190>
 <i><font color="gray">Left: diagonal layout. Center: loose layout. Right: graph layout.</font></i>
+
+<b>Icons</b>
+Timeline mode can display two different icons: solid and outline circles. Solid circles represent positive values and outlined circles represent negative values.</li></ul>
+
+
+<h3>CALENDAR</h3>
+The calendar view is one of two temporal modes for visualizing data on TimeFlow (timeline is the other temporal view). The calendar provides three different modes for viewing data:
+<li><b>Daily</b>: each row represents a week, starting on Sunday and ending on Saturday.</li><li><b>Monthly</b>: each row represents a year, starting in January and ending in December</li><li><b>Yearly</b>: each row represents a decade</li>

@@ -1,4 +1,4 @@
-<h1>TimeFlow
+<h1>TimeFlow Analytical Timeline
 <font color="gray">Visual timelines for investigation</font></h1>
 <img src="http://flowingmedia.com/timeflow/images/timeflow2.gif">
 <br>
@@ -6,9 +6,9 @@
 <h3>Want to get started quickly? [[ Download now!|Download and Install TimeFlow ]]
 Read this page: [[ Top tips for getting going fast|Top Tips ]].</h3>
 
-Time Flow is a visualization tool for temporal data. The current release is "alpha" software--a very early version that may have bugs and glitches.
+<b>TimeFlow Analytical Timeline</b> is a visualization tool for temporal data. The current release is "alpha" software--a very early version that may have bugs and glitches.
 
-TimeFlow helps you analyze temporal data with five different displays:
+The tool helps you analyze temporal data with five different displays:
 <ul><li><b>[[Timeline View]]</b>: plots events over time on a scrollable, horizontal timeline</li><li><b>[[Calendar View]]</b>: plots events by day, month, and year in calendar format</li><li><b>[[Bar Chart View]]</b>: a flexible, aggregate view of data points. It allows users to aggregate data by any header in the data set.</li><li><b>[[Table View]]</b>: a straightforward table view of all data points</li><li><b>[[List View]]</b>: a simple list of events shown on the timeline, complete with description and metadata about each data point</li>
 </ul>
 

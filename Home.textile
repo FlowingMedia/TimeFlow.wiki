@@ -116,7 +116,7 @@ More than anything else, the summary is useful for getting a sense of the data o
 <br>
 <br>
 <h3>FILTERS</h3>
-All views allow for filtering of values. Filters are global so, once a filter is set in one view, all other views will reflect the results of that action. TimeFlow provides three types of filters: search, field filters, and date filters.
+All views allow for filtering of values. Filters are global so, once a filter is set in one view, all other views will reflect the results of that action. TimeFlow provides three types of filters that can be combined: search, field filters, and date filters. Filter options are found on the "Filters" menu (see image below). 
 
 <img src="http://flowingmedia.com/timeflow/images/filters_menu.gif">
 <i><font color="gray">Filters menu.</font></i>
@@ -128,7 +128,14 @@ All views allow for filtering of values. Filters are global so, once a filter is
 <b>Field Filters</b>
 <li><b>Textual filters</b>: based on data fields, allows users to filter all data points by a given category. User chooses from a menu of filter options</li><li><b>Numeric</b>: if a data field is numeric, the filter option is presented in numeric mode, showing a bar chart of the distribution of values. Dragging the ends of the bar chart causes the filter to narrow down the values being shown on the screen. The values that fall outside of the chosen range are not shown.</li><li><b>Date filters</b>: when a data field is comprised of dates, a data filter is presented, which allows users to filter values between a starting and an ending date.</li>
 
-<b>Note</b>: The navigation bar is not a date filter; it only affects what’s visible on the timeline view, but doesn’t filter out values from the table, list, and calendar views.
+<b>Note</b>: The navigation bar is not a date filter; it only affects what’s visible on the timeline view, but doesn’t filter out values from the table, list, and calendar views.</ul>
+
+As a user adds filters to the data, these options are listed in the Filters dashboard of the application. The dashboard gives a detailed view of the options at the user's disposal and allow for tweaking of values. This is also the place where users can remove specific filters. Removing all filters (including any searches) can be done by clicking on the "clear all" button at the top of the filter dashboard.
+
+<img src="http://flowingmedia.com/timeflow/images/filter_details.gif">
+<i><font color="gray">Filter dashboard showing details of filters the user has added but hasn't applied yet. Removing individual filters can be done by clicking on the red circles on the right. To remove all filters, use the "clear all" button at the top of the dashboard.</font></i>
+
+
 
   
  

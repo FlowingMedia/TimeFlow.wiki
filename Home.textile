@@ -14,7 +14,7 @@ We currently support three data formats:
 <h4>DATA FIELDS</h4>
 TimeFlow supports five types of data fields:
 <ul><li><b>text</b></li><li><b>lists</b>: compilations of comma-separated text values</li><li><b>URLs</b></li><li><b>numbers</b>: European style numbers are <b>not</b> supported <font color="gray">(e.g. 2,000.00 is not supported)</font></li><li><b>dates</b>:  a variety of formats are supported (having dashes, slashes, all numbers, numbers with words in English for months, etc.) Years are always required. Hours aren't required but, when present, are supported in a 24-hour clock. European style dates (with days before months) are <b>not</b> supported <font color="gray">(e.g. 08/02/2010 is interpreted as August 2, 2010)</font></li>
-</ul>
+</ul></ul>
 
 <h3>TIMELINE</h3>
 The timeline view is one of two temporal modes for visualizing data on TimeFlow (calendar is the other temporal view). The timeline shows two kinds of time-based events:

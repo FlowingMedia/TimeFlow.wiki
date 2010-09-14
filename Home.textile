@@ -1,5 +1,3 @@
-<h1>Feinberg Mode</h1>
-Feinberg mode is for making things more Feinberg-like. It includes parameters for adjusting sarcasm, rage, and hopelessness.
 
 <h1>TimeFlow
 <font color="gray">Visual timelines for investigation</font></h1>

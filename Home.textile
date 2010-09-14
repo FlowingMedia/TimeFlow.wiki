@@ -3,3 +3,8 @@
 Time Flow is a visualization tool for temporal data. It provides five display modes:
 <ul><li><b>[[Timeline View]]</b>: plots events over time on a scrollable, horizontal timeline</li><li><b>[[Calendar View]]</b>: plots events by day, month, and year in calendar format</li><li><b>[[Bar Chart View]]</b>: a flexible, aggregate view of data points. It allows users to aggregate data by any header in the data set.</li><li><b>[[Table View]]</b>: a straightforward table view of all data points</li><li><b>[[List View]]</b>: a simple list of events shown on the timeline, complete with description and metadata about each data point</li>
 </ul>
+
+
+Here are other helpful documentation pages:
+<ul><li><b>[[Data]]</b>: formats, fields, etc.</li><li><b>[[Filters]]</b>: how they work</li><li><b>[[Guide for Developers]]</b>: all you ever wanted to know about the guts of the system</li>
+</ul>

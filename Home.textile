@@ -10,9 +10,7 @@ We currently support three data formats:
 
 <b>Limitation</b>: if your database has more than 20,000 rows, you may run into problems. Also, once your database has more than a few thousand rows, you may experience sluggish response time.
 
-<h3>How the Visualizations Work</h3>
-
-<b>TIMELINE</B>
+<h3>TIMELINE</h3>
 The timeline view is one of two temporal modes for visualizing data on TimeFlow (calendar is the other temporal view). The timeline shows two kinds of time-based events:
 <ul><li>point-in-time events: those that happen in a given moment in time, represented by a dot and a label</li><li>date-range events: represented by a horizontal line and label</li><ul>
 

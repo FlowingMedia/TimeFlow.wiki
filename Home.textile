@@ -8,7 +8,7 @@ Time Flow is a visualization tool for temporal data. It provides five display mo
 We currently support three data formats:
 <ul><li>paste from spreadsheet/HTML page</li><li>import CSV file</li><li>import TSV file</li></ul>
 
-<b>Limitation</b>: if your database has more than 20,000 rows, you may run into problems. Also, once your database has more than a few thousand rows, you may experience a distinct pause during loading.
+<b>Limitation</b>: if your database has more than 20,000 rows, you may run into problems. Also, once your database has more than a few thousand rows, you may experience sluggish response time.
 
 <h3>TIMELINE</h3>
 The timeline view is one of two temporal modes for visualizing data on TimeFlow (calendar is the other temporal view). The timeline shows two kinds of time-based events:
@@ -39,7 +39,29 @@ Timeline mode can display two different icons: solid and outline circles. Solid 
 
 
 <h3>CALENDAR</h3>
-The calendar view is one of two temporal modes for visualizing data on TimeFlow (timeline is the other temporal view). The calendar provides three different modes for viewing data:
+The calendar view is one of two temporal modes for visualizing data on TimeFlow (timeline being the other). The calendar provides three different modes for viewing data:
 <li><b>Daily</b>: each row represents a week, starting on Sunday and ending on Saturday.</li><li><b>Monthly</b>: each row represents a year, starting in January and ending in December</li><li><b>Yearly</b>: each row represents a decade</li>
 
 <img src="http://flowingmedia.com/timeflow/images/calendar_mode.gif"> 
+
+<b>Icons:</b>
+There is a variety of icons that appear on the calendar view: solid, outline, and concentric circles. This variety indicates different levels of aggregation:
+<li><b>Solid circle</b>: represents a single, positive data point.</li><li><b>Outlined circle</b>: represents a single data point with negative value.</li><li><b>Concentric circles</b>: represents the aggregation of multiple data points of the same type. For example, on the First 100 Days data set, there might have been five meetings at the white house and those get shown as a single set of aggregated circles. The size of the concentric circles varies depending on the number of items being aggregated.</li><li><b>Pie chart</b>:
+
+Area
+
+Number of items the chart represents
+
+Dot size value
+
+Each slice refers to a value in the color dimension
+
+Note: we have capped the size of the pie chart
+
+Levels of aggregation:
+
+                        A single item is represented by a solid colored circle
+
+                        A bunch of items of the same color are aggregated into concentric circles
+
+                        A collection of concentric circles looks like a pie chart.            

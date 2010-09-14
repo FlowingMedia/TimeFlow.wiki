@@ -18,3 +18,6 @@ The timeline view is one of two temporal modes for visualizing data on TimeFlow 
 Most investigative data sets are too big to fit in a single screen, so scrolling is crucial. In TimeFlow, the timeline scrolling mechanism, located at the bottom, also functions as a zoom control. 
 
 <img src="http://flowingmedia.com/timeflow/images/timeline_no_tracks_explanation.gif">
+<b>Zooming</b>
+These are the multiple ways users can zoom in the Timeline mode of TimeFlow:
+<li><b>Navigation Bar</b>: by clicking and dragging the yellow handles on the navigation bar, users adjust the viewing window, zooming in and out of the data set.</li><li><b>Time Buttons</b>: the time markers (years, months, days) at the bottom of the screen are interactive. Clicking on one of them causes the timeline to show that time slice only.</li>

@@ -4,7 +4,7 @@
 <br>
 <br>
 <h3>Want to get started quickly? [[ Download now!|Download and Install TimeFlow ]]
-Read this page: [[ Top tips for getting going fast|Top Tips ]].</h3>
+And then read this page: [[ Top tips for getting going fast|Top Tips ]].</h3>
 
 <b>TimeFlow Analytical Timeline</b> is a visualization tool for temporal data. The current release is "alpha" software--a very early version that may have bugs and glitches.
 

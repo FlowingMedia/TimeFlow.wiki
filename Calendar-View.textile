@@ -1,0 +1,23 @@
+<h3>CALENDAR</h3>
+The calendar view is one of two temporal modes for visualizing data on TimeFlow (timeline being the other). The calendar provides three different modes for viewing data:
+<li><b>Daily</b>: each row represents a week, starting on Sunday and ending on Saturday.</li><li><b>Monthly</b>: each row represents a year, starting in January and ending in December</li><li><b>Yearly</b>: each row represents a decade</li>
+
+<img src="http://flowingmedia.com/timeflow/images/calendar_mode.gif"> 
+<br>
+<br>
+<b>Calendar Icons</b> (and aggregation):
+There is a variety of icons that appear on the calendar view: solid, outline, and concentric circles. This diversity indicates different levels of data aggregation. The calendar aggregates data because, unlike the timeline view where users can zoom in indefinitely, this view has limited space per unit of time (day/month/year). So the icons reflect increasing levels of data compactness: 
+<li><b>Solid circle</b>: represents a single, positive data point.</li><li><b>Outlined circle</b>: represents a single data point with negative value.</li><li><b>Concentric circles</b>: represents the aggregation of multiple data points of the same type. For example, on the First 100 Days data set, there might have been five meetings at the White House and those get shown as a single set of concentric circles of the same color. The size of the concentric circles varies depending on the number of items being aggregated.</li><li><b>Pie chart</b>: the icon that aggregates the most data. It represents a collection of concentric circles that would have been too long to display inside a  day/month/year in the calendar view. The overall area of the pie chart refers to either the number of items being aggregated or to their numeric value (in case there are numeric values in the data).  Each slice represents a value in the color dimension--for example, if I'm looking at the First 100 days data set by location, each slice in a pie chart would refer to a different location. 
+<i><b><font color="gray">Note:</b> We cap the size of the pie chart so that it doesn't spill over other cells in the calendar</font></i>
+<br>
+<img src="http://flowingmedia.com/timeflow/images/calendar_icons.gif">
+<i><font color="gray">The calendar has different icons for different levels of data aggregation:
+- solid circle = single positive data value
+- outlined circle = single negative data value
+- concentric circles = multiple data points of the same type
+- pie cart = compilation of multiple sets of concentric circles </font></i>
+
+<br>
+<br>
+<b>Calendar Layout</b>
+<li><b>Loose</b>: shows days/months/years at a pre-set size, where the user counts on a vertical scroll bar to navigate the data </li><li><b>Compressed</b>: compressed the size of days/month/years in an attempt to pack as much of the calendar in a single screen as possible </li>

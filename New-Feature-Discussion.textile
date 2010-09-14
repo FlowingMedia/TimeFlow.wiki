@@ -1,15 +1,12 @@
-<h1>Possible new features</h1>
+h1. Possible new features
 
 This is a space for discussing features proposed by users. Feel free to add your thoughts here!
 
-Zoom tools. It'd be really nice if I could change the vertical scale without messing with the horizontal.
+* Zoom tools. It'd be really nice if I could change the vertical scale without messing with the horizontal.
+* Scrolling like any other program. Something like Photoshop's ability to CTRL-scroll for horizontal would be nice.
+* Layout tools: Label over lines, font, size, weight, decoration. Color chooser. Line type, weight, endpoint type.
+* Export to image file types.
+* Support for AD/BC dates
 
-Scrolling like any other program. Something like Photoshop's ability to CTRL-scroll for horizontal would be nice.
-
-Layout tools: Label over lines, font, size, weight, decoration. Color chooser. Line type, weight, endpoint type.
-
-Export to image file types.
-
-UI tools: 
-
-Ability to deal with open-ended events (no start or end date) explicitly would be nice, too.
+h2. UI tools:
+* Ability to deal with open-ended events (no start or end date) explicitly would be nice, too.

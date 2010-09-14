@@ -5,7 +5,7 @@ All views allow for filtering of values. Filters are global so, once a filter is
 <i><font color="gray">Filters menu.</font></i>
 
 <b>Search</b>
-            - freeform keyword search, user types in a word into  the search textfield
+            - keyword search, user types in a word into  the search textfield
             - regular expression search typed in the same search field         
 
 <b>Field Filters</b>

@@ -54,6 +54,6 @@ There is a variety of icons that appear on the calendar view: solid, outline, an
 <br>
 <br>
 <h3>BAR CHART</h3>
-The bar chart in TimeFlow shows aggregate views of data. For example, if I'm viewing the events in the First 100 Days data set by type, this view will show me a bar chat of how many remarks, meetings, calls, trips there are in the entire data set:
+The bar chart in TimeFlow shows aggregate views of data. For example, if I'm viewing the events in the First 100 Days by type (as tracks in the timeline), this view will show me a bar chat of how many remarks, meetings, calls, trips there are in the entire data set:
  
 <img src="http://flowingmedia.com/timeflow/images/bar_chart.gif"> 

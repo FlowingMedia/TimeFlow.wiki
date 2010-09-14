@@ -2,8 +2,16 @@ TimeFlow is a work in progress, and we'd love to have you help it grow. This pag
 
 <h1>Code Structure</h1>
 
-<h2>Data</h2>
+<h3>Data</h3>
 
-<h2>Visualizations</h2>
+<h3>Visualizations</h3>
 
-<h2>The Application</h2>
+<h3>The Application</h3>
+
+<h1>Entry points for contributors</h1>
+
+<h3>Input/Output</h3>
+
+<h3>More visualizations</h3>
+
+<h3>More statistics</h3>

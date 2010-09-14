@@ -4,7 +4,7 @@ TimeFlow is a work in progress, and we'd love to have you help it grow. This pag
 
 TimeFlow is a Java desktop application, using the Swing UI framework. Creating a desktop program sidesteps the issues of security and reliabiity that surround hosted applications, and allows us to take advantage of Java's fast processing speed and flexible graphics.
 <p>
-The program itself is divided into three main parts: data handling, visualization, and the main application UI code. 
+The program itself is divided into three main parts: data handling, visualization, and the main application UI code. If you're the kind of person who likes to dive headfirst into the code, go for it! Otherwise, here's a roadmap.
 
 <h3>Data</h3>
 
@@ -14,13 +14,18 @@ As you might expect, a timeline program needs to deal with dates and times at ma
 <b>timeflow.data.db</b><br>
 The data that backs "acts" on a timeline is represented using a simple in-memory database, an <b>ActDB</b> that contains individual records called <b>Act</b>s. An ActDB has a schema that includes <b>Field</b>s that can be of arbitrary types. 
 <p>
+In addition, each <b>ActDB</b> has a source field and a description field, to note its provenance. It also allows "aliasing," where a <b>Field</b> with one name can be referred to by a different one. This may seem odd, but it turns out to be extremely convenient in setting up the visualization: we can simply alias special Strings to mean the fields that define color, size, and other visual attributes.
+<p>
 <b>timeflow.data.db.filter</b><br>
 Selecting subsets of <b>Act</b>s is handled by <b>ActFilter</b> subclasses that either "accept" or "reject" individual <b>Act</b>s. This package contains an unsurprising set of filters, for selecting items by particular field values, by regex matching, etc.
 <p>
 <b>timeflow.data.format.field</b><br>
-This package handles reading and writing the values of individual fields. The main subtlety is that we need to do a lot of guessing. We want to be able to import data from sources where types may not be specified, so we need to guess the type of a value given only its String representation. Sometimes this is straightforward: for example, a string beginning "http://" is probably a URL. But in other cases it's tricky. Is "90210" a number or a zipcode? And
+This package handles reading and writing the values of individual fields. The main subtlety is that we need to do a lot of guessing. We want to be able to import data from sources where types may not be specified, so we need to guess the type of a value given only its String representation. Sometimes this is straightforward: for example, a string beginning "http://" is probably a URL. But in other cases it's tricky. Is "90210" really a number?
 <p>
 To encapsulate the code for this messiness, there is an abstract <b>FieldFormat</b> class that contains stubs for parsing, guessing, and formatting data. Then we have subclasses corresponding the Strings, String arrays, Date/Times, numbers, and URLs.
+<p>
+<b>timeflow.data.format.file</b><br>
+Code for importing and exporting timelines resides in this package. There is a native "TimeFlow" format, which consists of some metadata (field names and types, etc.) followed by tab-delimited text. There are also routines for reading tab/comma-separated values (TSV, CSV) and the MIT SIMILE timeline format. Some of the parsing code is a bit complex because it turns out that our key use case for TSV is cutting and pasting from Excel, and Excel's output TSV can actually be ambiguous in situations involving quoted text with line breaks.
 
 
 <h3>Visualizations</h3>

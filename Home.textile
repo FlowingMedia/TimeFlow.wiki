@@ -7,14 +7,13 @@ Time Flow is a visualization tool for temporal data. It provides five display mo
 <br>
 <h3>DATA IMPORT</h3>
 We currently support three data formats:
-<ul><li>paste from spreadsheet/HTML page</li><li>import CSV file</li><li>import TSV file</li></ul>
+<ul><li>paste from spreadsheet/HTML page</li><li>import CSV file</li><li>import TSV file</li>
 
 <b>Limitation</b>: if your database has more than 20,000 rows, you may run into problems. Also, once your database has more than a few thousand rows, you may experience sluggish response time.
 <br>
-<br>
-<h3>DATA FORMAT</h3>
-TimeFlow supports five types of data:
-<ul><li><b>text</b></li><li><b>lists</b>: compilations of comma-separated text values</li><li><b>URLs</b></li><li><b>numbers</b>: European style numbers are <b>not</b> supported <font color="gray">(e.g. 2,000.00 instead of 2.000,00)</font></li><li><b>dates</b>:  a variety of formats are supported (having dashes, slashes, all numbers, numbers with words in English for months, etc.) Years are always required. Hours aren't required but, when present, are supported in a 24-hour clock. European style dates (with days before months) are <b>not</b> supported <font color="gray">(e.g. 08/02/2010 is interpreted as August 2, 2010)</font></li>
+<h4>DATA FIELDS</h4>
+TimeFlow supports five types of data fields:
+<ul><li><b>text</b></li><li><b>lists</b>: compilations of comma-separated text values</li><li><b>URLs</b></li><li><b>numbers</b>: European style numbers are <b>not</b> supported <font color="gray">(e.g. 2,000.00 is not supported)</font></li><li><b>dates</b>:  a variety of formats are supported (having dashes, slashes, all numbers, numbers with words in English for months, etc.) Years are always required. Hours aren't required but, when present, are supported in a 24-hour clock. European style dates (with days before months) are <b>not</b> supported <font color="gray">(e.g. 08/02/2010 is interpreted as August 2, 2010)</font></li>
 </ul>
 
 <h3>TIMELINE</h3>

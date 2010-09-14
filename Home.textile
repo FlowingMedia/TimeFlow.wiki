@@ -69,4 +69,4 @@ The table mode displays a straight forward, spreadsheet-like view of the data. I
 
 Users are able to edit values directly on the table. Double clicking a cell causes the editor for that cell to appear:
 <img src="http://flowingmedia.com/timeflow/images/table_editing.gif">
-<i><font color="gray>Editing a cell on the table view.</font></i>
+<i><font color="gray">Editing a cell on the table view.</font></i>

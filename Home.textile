@@ -1,4 +1,4 @@
-<h1>TimeFlow Analytical Timeline
+<h1>TimeFlow Analytical Timeline<br>
 <font color="gray">Visual timelines for investigation</font></h1>
 <img src="http://flowingmedia.com/timeflow/images/timeflow2.gif">
 <br>

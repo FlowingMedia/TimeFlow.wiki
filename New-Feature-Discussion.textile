@@ -8,7 +8,7 @@ This is a space for discussing features proposed by users. Feel free to add your
 * Export to image file types.
 * Export to web (Javascript? HTML?).
 * Support for AD/BC dates
-* Support for time lines spanning thousands, millions, or billions of years
+* Support for time lines spanning thousands, millions, or billions of years　(While this is no doubt desirable in a general use timeliner, I'm not sure there are many news stories that deal in anything longer than 'decades')
 
 h2. UI tools:
 * Ability to deal with open-ended events (no start or end date) explicitly would be nice, too.

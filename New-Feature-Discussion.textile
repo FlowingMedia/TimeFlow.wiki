@@ -13,3 +13,7 @@ This is a space for discussing features proposed by users. Feel free to add your
 h2. UI tools:
 * Ability to deal with open-ended events (no start or end date) explicitly would be nice, too.
 * Ability to represent different calendars (Western, Indian, Chinese, ...) and convert between them.
+* Ability to change the colors representing different data points so you could group similar things together with colors that are closer to one another (like red, yellow, orange versus purple, blue, green) 
+* Ability to change the sizes of the dots in calendar or other views. 
+* Ability to change the sizes of the day boxes in calendar view. (My list view gets cut off because there are multiple entries in a box.) 
+* Ability to group by weeks rather than just days/months/years. 
